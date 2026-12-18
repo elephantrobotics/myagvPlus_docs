@@ -81,11 +81,9 @@
   - [7.2 Pedestrian Following Case](7-Development_case/7.2-Pedestrian_tracking_feature/7.2.1-Pedestrian_following_feature.md)
 
 
-[8 Related Downloadable Resources](8-FilesDownload/README.md)
-
-- [8.1 Product Drawings](8-FilesDownload/8.1-productBrochure.md)
-
-- [8.2 Promotional Materials](8-FilesDownload/8.2-PublicityMaterial.md)
+- [8 Related Downloadable Resources](8-FilesDownload/README.md)
+  - [8.1 Product Drawings](8-FilesDownload/8.1-productBrochure.md)
+  - [8.2 Promotional Materials](8-FilesDownload/8.2-PublicityMaterial.md)
 
 
 ## Support and Services

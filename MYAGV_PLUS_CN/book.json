@@ -23,6 +23,14 @@
       "logo":"/photo/logo.png",
       "logoLink":"https://www.elephantrobotics.com/myagv-plus-cn/",
       "logoLinkTitle":"返回 myAGV Plus 产品页",
+      "languageSwitch": {
+        "current": "zh-CN",
+        "alternateRoot": "/docs/myAGV_Plus_en/",
+        "chapters": {
+          "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.1-ROS2_Introduction.md": "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.1-ROS2_Installation.md",
+          "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.5-Navigation2.md": "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.5-Navigation-Map_Navigation.md"
+        }
+      },
       "favicon": "./favicon.ico"
     },
     "password": {

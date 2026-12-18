@@ -19,10 +19,18 @@
     },
    "pluginsConfig": {
     "theme-fexa":{
-      "search-placeholder":"输入关键字搜索", 
+      "search-placeholder":"Search documentation",
       "logo":"/photo/logo.png",
       "logoLink":"https://www.elephantrobotics.com/en/myagv-plus/",
       "logoLinkTitle":"Back to the myAGV Plus product page",
+      "languageSwitch": {
+        "current": "en",
+        "alternateRoot": "/docs/myAGV_Plus_cn/",
+        "chapters": {
+          "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.1-ROS2_Installation.md": "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.1-ROS2_Introduction.md",
+          "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.5-Navigation-Map_Navigation.md": "6-Software_Development_Guide/6.2-ApplicationBaseROS2/6.2.5-Navigation2.md"
+        }
+      },
       "favicon": "./favicon.ico"
     },
     "password": {
